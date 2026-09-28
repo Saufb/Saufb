@@ -1,4 +1,4 @@
-# Raf & Casper 👨‍💻  
+# Casper 👨‍💻  
 **Multi-Language Developer | Problem Solver | Cybersecurity & Penetration Testing**
 
 ## 🛠️ Technical Skills
